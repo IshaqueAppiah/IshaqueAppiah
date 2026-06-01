@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Ishaque Appiah 👋
 
-<!--
-**IshaqueAppiah/IshaqueAppiah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This account is primarily used for job applications and professional collaboration.
 
-Here are some ideas to get you started:
+## Primary GitHub Profile
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main development work, contributions, and portfolio can be found at:
+
+https://github.com/amt-ishaqueappiah
+
+## Featured Projects
+
+- Angular Applications
+- Spring Boot APIs
+  
+
+
+For my complete contribution history and active repositories, please visit my primary profile above.
